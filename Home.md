@@ -1,1 +1,1 @@
-Welcome to the xml_search wiki!
+XMLCat - консольное приложения для поиска XML узлов, объединение результата поиска из нескольких файлов в один, и т.д. основанное на использовании технологий [XPath](https://ru.wikipedia.org/wiki/XPath) и [XQuery](https://ru.wikipedia.org/wiki/XQuery).

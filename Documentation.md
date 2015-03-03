@@ -1,6 +1,6 @@
-# Документация
+# Documentation
 
-## Ключи
+## Keys
 
 * -q - XPath query to find data
 
@@ -16,4 +16,8 @@
 
 * -r - replace found data
 
-    `xmlCat -q parent/child[attr=value] -r subchild -o out.xml`
+    `xmlCat file1.xml -q parent/child[attr=value] -r subchild -o out.xml`
+
+* -d - delete found data by XPath
+
+    `xmlCat file1.xml -d parent/child[attr=value] -o out.xml`

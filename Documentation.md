@@ -6,7 +6,7 @@
 |  -q | XPath query to find data| [Find data](https://github.com/masquel/xmlCat/wiki/Documentation#find-data) |
 |  -o | Output filename | [Output file](https://github.com/masquel/xmlCat/wiki/Documentation#output-file) |
 |  -r | Replace find data (using together with key `-q`)| [Replace](https://github.com/masquel/xmlCat/wiki/Documentation#replace-data) |
-|  -d | Delete found data | [Delete](https://github.com/masquel/xmlCat/wiki/Documentation#delete-file) |
+|  -d | Delete found data | [Delete](https://github.com/masquel/xmlCat/wiki/Documentation#delete-data) |
 
 
 ### Find data

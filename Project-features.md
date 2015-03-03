@@ -1,6 +1,6 @@
-Большинство веб-сервисов обмениваются данными в формате XML. 
-Данный проект нацелен на создание приложения, которое позволит искать нужные XML-узлы в файлах большого объема по атрибутам, дочерним элементам, родительским элементам и так далее с возможностью объединения этих данных в один файл.
-
+A lot of web servers and application send to each other xml files.
+But there is no any application to edit this files simple and fast.
+This project is going to be easy in use, for programmers will be able console application, for other people, who don't want to install any soft on their computers will be able a web application.
 
 - [ ] Application for parsing XML files
 - [ ] XPath

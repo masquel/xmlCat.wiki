@@ -1,23 +1,30 @@
 # Documentation
 
 ## Keys
+| Key | Description | Example |
+|-----|-------------| ------- |
+|  -q | XPath query to find data| (Find data)[] |
+|  -o | Output filename | (Output file)[] |
+|  -r | Replace find data (using together with key `-q`)| (Replace)[] |
+|  -d | Delete found data | (Delete)[] |
 
-* -q - XPath query to find data
+
+### Find data
 
     `xmlCat file1.xml -q parent/child[attr=value]`
 
     `xmlCat file1.xml -q parent/child[attr=value] file2.xml -q parent/child[attr=value2]`
 
-* -o - output filename
+### Output file
 
     `xmlCat -o out.xml`
 
     `xmlCat file1.xml -q parent/child[attr=value] file2.xml -q parent/child[attr=value2] -o out.xml`
 
-* -r - replace found data
+### Replace data
 
     `xmlCat file1.xml -q parent/child[attr=value] -r subchild -o out.xml`
 
-* -d - delete found data by XPath
+### Delete data
 
     `xmlCat file1.xml -d parent/child[attr=value] -o out.xml`

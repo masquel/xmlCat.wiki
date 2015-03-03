@@ -6,7 +6,7 @@ This project is going to be easy in use, for programmers is console application,
 
 
 ## TODO list:
-- [x] ~Application for parsing XML files~
+- [x] ~~Application for parsing XML files~~
 - [ ] XPath
 - [ ] Edit nodes
 - [ ] Delete nodes
